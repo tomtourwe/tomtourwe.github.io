@@ -6,6 +6,7 @@ layout: default
   {% include meta.html post=page %}
   {{ content }}
 
+  {% include tenderai.html %}
   {% include sharing.html post=page %}
 
   {% if site.comments.isso_domain or site.comments.disqus_shortname %}

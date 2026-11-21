@@ -1,5 +1,7 @@
 ---
 title: "Working with an AI partner: considerations for a strong R&D proposal"
+seo_title: "Choosing an AI partner for an R&D project: a checklist"
+description: "What a strong AI partner looks like, and how to set up the collaboration, when you apply for R&D funding for an AI project."
 layout: post
 ---
 

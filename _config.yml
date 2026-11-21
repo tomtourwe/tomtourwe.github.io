@@ -1,6 +1,6 @@
 title: "Tom Tourwé — software / AI engineer, PhD"
 author: "Tom Tourwé"
-description: "Professional website"
+description: "Tom Tourwé on writing strong R&D funding proposals and running applied AI projects."
 permalink: /:title/
 lang: "en"
 excerpt_separator: "\n\n\n"
@@ -34,6 +34,9 @@ external: # accepts {file, title, url, icon, sidebaricon}
     }
 
 # Contact information
+# Link to tenderAI under each article; empty = no link shown
+tenderai_url: ""
+
 contact_info:
   part_a: "bew.ewruot.mot" # "tom.tourwe.web" reversed
   part_b: "eb.tenelet" # "telenet.be" reversed
@@ -49,5 +52,9 @@ plugins:
 defaults:
   - scope:
       path: "assets"
+    values:
+      sitemap: false
+  - scope:
+      path: "transgaumaise.html"
     values:
       sitemap: false

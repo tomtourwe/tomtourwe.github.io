@@ -1,12 +1,16 @@
 ---
 title: "What experts look for in a strong R&D proposal"
 permalink: "/evaluation-guide/"
+seo_title: "What evaluators look for in an R&D proposal"
+description: "The topics evaluators examine critically in an R&D funding proposal, why each one matters, and the questions they raise."
+translations:
+  - { lang: "nl", url: "/nl/vlaio-projectvoorstel-wat-experten-beoordelen/" }
 layout: post
 ---
 
 This article provides an overview of the topics I evaluate critically in an R&D proposal as a reviewer. It explains at a high level why each topic is important and links to other articles that provide more details. Each of these detailed articles focuses on specific questions I typically ask, the patterns that raise concerns, and what distinguishes proposals that get funded from those that don't.
 
-By understanding these topics, why they are imporant, and the questions they trigger, you can better anticipate feedback and significantly improve the quality and credibility of your proposal.
+By understanding these topics, why they are important, and the questions they trigger, you can better anticipate feedback and significantly improve the quality and credibility of your proposal.
 
 
 
@@ -20,9 +24,9 @@ Strong proposals start with a concrete customer problem, not with a technology l
 
 **Second, why does this problem matter?** Beyond describing the problem, you must prove significance. How many customers experience this problem? What is the impact on their business? Why hasn't it been solved already? What happens if it remains unsolved? The goal is to help me understand this problem is worth the investment.
 
-**Third, why is AI the right tool for this problem?** It’s not enough to say AI is involved — you need to show that the problem fundamentally _requires_ AI. This means explicitly linking the customer problem to what AI is uniquely good at: prediction, classification, recommendation, language understanding, vision, planning, etc. Strong explanations make this link concrete, for example: “Unplanned equipment downtime → time-series prediction on sensor data to detect a known failure 24–48 hours in advance.” Weak explanations stay abstract: “AI will predict failures.” The goal is for me to immediately recognize that the problem maps cleanly to a known AI technique, and why non-AI approaches are not sufficient, for example because fixed rules or manual analysis can not capture the important but subtle patterns. 
+**Third, why is AI the right tool for this problem?** It’s not enough to say AI is involved — you need to show that the problem fundamentally _requires_ AI. This means explicitly linking the customer problem to what AI is uniquely good at: prediction, classification, recommendation, language understanding, vision, planning, etc. Strong explanations make this link concrete, for example: “Unplanned equipment downtime → time-series prediction on sensor data to detect a known failure 24–48 hours in advance.” Weak explanations stay abstract: “AI will predict failures.” The goal is for me to immediately recognize that the problem maps cleanly to a known AI technique, and why non-AI approaches are not sufficient, for example because fixed rules or manual analysis cannot capture the important but subtle patterns. 
 
-**In-depth article →** [Problem statements that convince](/2026-01-10-problem-statements-that-convince)
+**In-depth article →** [Problem statements that convince](/problem-statements-that-convince/)
 
 ---
 
@@ -42,7 +46,7 @@ Strong proposals start with customers you can actually reach. Year 1: three beta
 
 Every number should trace back to concrete actions: how many salespeople, their realistic capacity, market penetration constraints, sales cycle length. Growth rates should decrease over time as you saturate accessible markets—this shows you understand real business dynamics.
 
-When I ask questions your numbers, you should have clear answers, not market research about billion-dollar opportunities.
+When I ask questions about your numbers, you should have clear answers, not market research about billion-dollar opportunities.
 
 **In-depth article →** [Building a credible business case -- Coming soon]()
 
@@ -74,7 +78,7 @@ Beyond partner selection, proposals must show realistic effort distribution. Pro
 
 The partnership structure should also address long-term sustainability. What happens after the project ends? Do you have plans to hire or develop similar expertise internally? Can you maintain and extend the solution? Proposals that create permanent dependency on external partners are weaker than those with clear paths to internal capability.
 
-**In-depth article →** [Working with an AI Partner](/2025-12-27-working-with-an-AI-partner/)
+**In-depth article →** [Working with an AI Partner](/working-with-an-AI-partner/)
 
 ---
 
@@ -84,13 +88,13 @@ Many organizations work with external consultants to help structure and write th
 
 The fundamental issue is that even experienced proposal writers cannot create content you don't have. They can help with structure, language, and alignment with funding criteria — but the substance must come from you. Your domain expertise, technical understanding, market insights, and business vision form the foundation.
 
-Strong proposals result from real collaboration where roles are clear: you provide the deep knowledge of what you're building, why you're building in and how you will do so, while the writer helps translate that into a coherent, well-structured document that meets evaluation criteria.
+Strong proposals result from real collaboration where roles are clear: you provide the deep knowledge of what you're building, why you're building it and how you will do so, while the writer helps translate that into a coherent, well-structured document that meets evaluation criteria.
 
 When selecting a proposal writer, look beyond general funding experience. For AI-driven projects especially, writers with relevant technical depth — understanding what different AI techniques can and cannot do, what constitutes genuine innovation versus standard application — produce stronger proposals because they can help identify and articulate real technical challenges.
 
 Generic proposal writers often produce impressive-sounding but technically hollow proposals. They list popular techniques without understanding which approaches actually make sense for the problem, or why certain methods are needed. I easily recognize this pattern.
 
-**In-depth article →** [Working with a Proposal Writer](/2025-12-31-working-with-a-proposal-writer/)
+**In-depth article →** [Working with a Proposal Writer](/working-with-a-proposal-writer/)
 
 ---
 
