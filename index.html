@@ -13,7 +13,8 @@ seo_title: "Tom Tourwé — R&D proposals and applied AI"
 {% endif %}
 
 {% if site.show_excerpts %}
-  {% for post in site.posts %}
+  {% assign posts = site.posts | where_exp: "p", "p.lang != 'nl'" %}
+  {% for post in posts %}
     <article>
       {% include meta.html post=post %}
       {{ post.excerpt }}

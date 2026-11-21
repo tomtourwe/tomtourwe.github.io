@@ -4,6 +4,9 @@ layout: default
 
 <article>
   {% include meta.html post=page %}
+  {%- for alt in page.translations %}
+  <p class="translation"><a href="{{ alt.url | relative_url }}" hreflang="{{ alt.lang }}">{% if alt.lang == "nl" %}Lees dit artikel in het Nederlands →{% else %}Read this article in English →{% endif %}</a></p>
+  {%- endfor %}
   {{ content }}
 
   {% include tenderai.html %}
@@ -18,10 +21,12 @@ layout: default
 </article>
 
 {% unless site.show_minimal or site.footer  %}
-{% if page.next.url or page.previous.url %}
+{% assign next_ok = false %}{% if page.next.url and page.next.lang == page.lang %}{% assign next_ok = true %}{% endif %}
+{% assign prev_ok = false %}{% if page.previous.url and page.previous.lang == page.lang %}{% assign prev_ok = true %}{% endif %}
+{% if next_ok or prev_ok %}
 <footer class="nowrap {% if site.show_frame %}dark{% else %}smooth{% endif %}">
-  {% if page.next.url %}<a href="{{ page.next.url | relative_url }}">« {{ page.next.title }}</a> {% endif %}
-  {% if page.previous.url %} <a href="{{ page.previous.url | relative_url }}">{{ page.previous.title }} »</a>{% endif %}
+  {% if next_ok %}<a href="{{ page.next.url | relative_url }}">« {{ page.next.title }}</a> {% endif %}
+  {% if prev_ok %} <a href="{{ page.previous.url | relative_url }}">{{ page.previous.title }} »</a>{% endif %}
 </footer>
 {% endif %}
 {% endunless %}

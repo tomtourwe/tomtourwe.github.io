@@ -13,20 +13,18 @@ Dit artikel geeft een overzicht van de onderwerpen waar ik als beoordelaar kriti
 
 Wie deze onderwerpen kent, en weet waarom ze belangrijk zijn en welke vragen ze oproepen, kan feedback beter voorzien en de kwaliteit en geloofwaardigheid van zijn voorstel sterk verbeteren.
 
-*Dit is de Nederlandse versie van [What experts look for in a strong R&D proposal](/evaluation-guide/).*
-
 
 
 ---
-## Probleemstelling: welk klantprobleem los je op, en is daar AI voor nodig?
+## Probleemstelling: welk probleem van een klant los je op, en is daar AI voor nodig?
 
-Sterke voorstellen vertrekken van een concreet klantprobleem, niet van een technologie die een toepassing zoekt. Als expert wil ik drie dingen duidelijk begrijpen:
+Sterke voorstellen vertrekken van een concreet probleem van een klant, niet van een technologie die een toepassing zoekt. Als expert wil ik drie dingen duidelijk begrijpen:
 
 **Ten eerste: wat is het eigenlijke probleem?** Vage uitspraken over "inefficiënte processen" of "nood aan betere beslissingsondersteuning" werken niet. Een sterke probleemstelling beschrijft een specifiek operationeel probleem: wat loopt er mis, hoe vaak, wat kost het, wat doen klanten er vandaag aan, en waarom schiet hun huidige aanpak tekort. Citaten van klanten, concrete data of operationele cijfers maken het probleem tastbaar.
 
 **Ten tweede: waarom is dit probleem belangrijk?** Het probleem beschrijven volstaat niet; je moet ook aantonen dat het ertoe doet. Hoeveel klanten hebben dit probleem? Wat is de impact op hun bedrijf? Waarom is het nog niet opgelost? Wat gebeurt er als het niet opgelost wordt? Het doel is dat ik begrijp dat dit probleem de investering waard is.
 
-**Ten derde: waarom is AI het juiste middel voor dit probleem?** Zeggen dat er AI aan te pas komt is niet genoeg; je moet tonen dat het probleem AI echt _nodig heeft_. Dat betekent dat je het klantprobleem expliciet koppelt aan iets waar AI bij uitstek goed in is: voorspellen, classificeren, aanbevelen, taal begrijpen, beelden herkennen, plannen, enzovoort. Een sterke uitleg maakt die koppeling concreet, bijvoorbeeld: "Onverwachte stilstand van machines → voorspelling op tijdreeksen van sensordata om een gekende storing 24 tot 48 uur vooraf te detecteren." Een zwakke uitleg blijft abstract: "AI zal storingen voorspellen." Het doel is dat ik meteen zie welke gekende AI-techniek bij het probleem past, en waarom een aanpak zonder AI niet volstaat, bijvoorbeeld omdat vaste regels of manuele analyse de belangrijke maar subtiele patronen niet kunnen vatten.
+**Ten derde: waarom is AI het juiste middel voor dit probleem?** Zeggen dat er AI aan te pas komt is niet genoeg; je moet tonen dat het probleem AI echt _nodig heeft_. Dat betekent dat je het probleem van een klant expliciet koppelt aan iets waar AI bij uitstek goed in is: voorspellen, classificeren, aanbevelen, taal begrijpen, beelden herkennen, plannen, enzovoort. Een sterke uitleg maakt die koppeling concreet, bijvoorbeeld: "Onverwachte stilstand van machines → voorspelling op tijdreeksen van sensordata om een gekende storing 24 tot 48 uur vooraf te detecteren." Een zwakke uitleg blijft abstract: "AI zal storingen voorspellen." Het doel is dat ik meteen zie welke gekende AI-techniek bij het probleem past, en waarom een aanpak zonder AI niet volstaat, bijvoorbeeld omdat vaste regels of manuele analyse de belangrijke maar subtiele patronen niet kunnen vatten.
 
 **Verdiepend artikel (Engels) →** [Problem statements that convince](/problem-statements-that-convince/)
 
