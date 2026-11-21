@@ -21,12 +21,23 @@ layout: default
 </article>
 
 {% unless site.show_minimal or site.footer  %}
-{% assign next_ok = false %}{% if page.next.url and page.next.lang == page.lang %}{% assign next_ok = true %}{% endif %}
-{% assign prev_ok = false %}{% if page.previous.url and page.previous.lang == page.lang %}{% assign prev_ok = true %}{% endif %}
-{% if next_ok or prev_ok %}
+{%- if page.lang == "nl" -%}
+  {%- assign same = site.posts | where: "lang", "nl" -%}
+{%- else -%}
+  {%- assign same = site.posts | where_exp: "p", "p.lang != 'nl'" -%}
+{%- endif -%}
+{%- assign newer = nil -%}{%- assign older = nil -%}
+{%- for p in same -%}
+  {%- if p.url == page.url -%}
+    {%- assign i = forloop.index0 -%}
+    {%- if i > 0 -%}{%- assign j = i | minus: 1 -%}{%- assign newer = same[j] -%}{%- endif -%}
+    {%- assign j = i | plus: 1 -%}{%- assign older = same[j] -%}
+  {%- endif -%}
+{%- endfor -%}
+{% if newer or older %}
 <footer class="nowrap {% if site.show_frame %}dark{% else %}smooth{% endif %}">
-  {% if next_ok %}<a href="{{ page.next.url | relative_url }}">« {{ page.next.title }}</a> {% endif %}
-  {% if prev_ok %} <a href="{{ page.previous.url | relative_url }}">{{ page.previous.title }} »</a>{% endif %}
+  {% if newer %}<a href="{{ newer.url | relative_url }}">« {{ newer.title }}</a> {% endif %}
+  {% if older %} <a href="{{ older.url | relative_url }}">{{ older.title }} »</a>{% endif %}
 </footer>
 {% endif %}
 {% endunless %}

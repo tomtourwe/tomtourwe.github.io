@@ -26,7 +26,7 @@ Sterke voorstellen vertrekken van een concreet probleem van een klant, niet van 
 
 **Ten derde: waarom is AI het juiste middel voor dit probleem?** Zeggen dat er AI aan te pas komt is niet genoeg; je moet tonen dat het probleem AI echt _nodig heeft_. Dat betekent dat je het probleem van een klant expliciet koppelt aan iets waar AI bij uitstek goed in is: voorspellen, classificeren, aanbevelen, taal begrijpen, beelden herkennen, plannen, enzovoort. Een sterke uitleg maakt die koppeling concreet, bijvoorbeeld: "Onverwachte stilstand van machines → voorspelling op tijdreeksen van sensordata om een gekende storing 24 tot 48 uur vooraf te detecteren." Een zwakke uitleg blijft abstract: "AI zal storingen voorspellen." Het doel is dat ik meteen zie welke gekende AI-techniek bij het probleem past, en waarom een aanpak zonder AI niet volstaat, bijvoorbeeld omdat vaste regels of manuele analyse de belangrijke maar subtiele patronen niet kunnen vatten.
 
-**Verdiepend artikel (Engels) →** [Problem statements that convince](/problem-statements-that-convince/)
+**Verdiepend artikel →** [Een probleemstelling die overtuigt](/nl/probleemstelling-die-overtuigt/)
 
 ---
 
@@ -74,7 +74,7 @@ Naast de keuze van partners moet het voorstel een realistische verdeling van het
 
 De samenwerking moet ook de lange termijn regelen. Wat gebeurt er na het project? Plan je vergelijkbare expertise aan te werven of zelf op te bouwen? Kun je de oplossing onderhouden en uitbreiden? Voorstellen die een blijvende afhankelijkheid van externe partners creëren, zijn zwakker dan voorstellen met een duidelijke weg naar eigen kennis.
 
-**Verdiepend artikel (Engels) →** [Working with an AI Partner](/working-with-an-AI-partner/)
+**Verdiepend artikel →** [Samenwerken met een AI-partner](/nl/samenwerken-met-een-ai-partner/)
 
 ---
 
@@ -90,7 +90,7 @@ Kijk bij het kiezen van een schrijver verder dan algemene ervaring met subsidies
 
 Algemene schrijvers leveren vaak voorstellen af die indrukwekkend klinken maar technisch hol zijn. Ze sommen populaire technieken op zonder te begrijpen welke aanpak zinvol is voor het probleem, of waarom bepaalde methodes nodig zijn. Dat patroon herken ik snel.
 
-**Verdiepend artikel (Engels) →** [Working with a Proposal Writer](/working-with-a-proposal-writer/)
+**Verdiepend artikel →** [Samenwerken met een externe schrijver](/nl/samenwerken-met-een-schrijver-van-projectvoorstellen/)
 
 ---
 

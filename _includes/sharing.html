@@ -1,24 +1,24 @@
 {% assign post_url = include.post.url | absolute_url %}
 
 {% capture email_subject %}
-Check out this article: {{ include.post.title }}
+{% if include.post.lang == "nl" %}Lees dit artikel: {% else %}Check out this article: {% endif %}{{ include.post.title }}
 {% endcapture %}
 
 {% capture email_body %}
-I thought you might find this interesting:
+{% if include.post.lang == "nl" %}Dit kan je interesseren:{% else %}I thought you might find this interesting:{% endif %}
 
 {{ include.post.title }}
 {{ post_url }}
 {% endcapture %}
 
 <div class="sharing-buttons">
-    <span class="sharing-label">Share via</span>
+    <span class="sharing-label">{% if include.post.lang == "nl" %}Delen via{% else %}Share via{% endif %}</span>
     <a
         href="https://www.linkedin.com/sharing/share-offsite/?url={{ post_url | url_encode }}"
         target="_blank"
         rel="noopener noreferrer"
         class="share-button linkedin"
-        title="Share on LinkedIn"
+        title="{% if include.post.lang == "nl" %}Delen op LinkedIn{% else %}Share on LinkedIn{% endif %}"
     >
         <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
             <path
@@ -31,13 +31,13 @@ I thought you might find this interesting:
     <a
         href="mailto:?subject={{ email_subject | strip | url_encode | replace: '+', '%20' }}&body={{ email_body | url_encode | replace: '+', '%20' }}"
         class="share-button email"
-        title="Share via Email"
+        title="{% if include.post.lang == "nl" %}Delen via e-mail{% else %}Share via Email{% endif %}"
     >
         <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
             <path
                 d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-.904.732-1.636 1.636-1.636h.91L12 11.39l9.454-7.568h.91c.904 0 1.636.732 1.636 1.636z"
             />
         </svg>
-        Email
+        {% if include.post.lang == "nl" %}E-mail{% else %}Email{% endif %}
     </a>
 </div>

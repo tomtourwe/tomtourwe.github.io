@@ -6,9 +6,11 @@
 <body>
 <header class="hover smooth">
   {% unless site.show_minimal and site.navigation and site.external %}
-    <h1 {% if site.navigation and site.external %}class="full"{% endif %}><a href="{{ "/" | relative_url }}">{{ site.title | escape }}</a></h1>
+    <h1 {% if site.navigation and site.external %}class="full"{% endif %}>{% if page.lang == "nl" %}<a href="{{ "/nl/" | relative_url }}">{{ site.title_nl | escape }}</a>{% else %}<a href="{{ "/" | relative_url }}">{{ site.title | escape }}</a>{% endif %}</h1>
   {% endunless %}
-  {% include menu.html menu=site.navigation %}
+  {% if page.lang == "nl" %}{% include menu.html menu=site.navigation_nl %}{% else %}{% include menu.html menu=site.navigation %}{% endif %}
+  {%- assign other = page.translations | first -%}
+  <nav>{% if page.lang == "nl" %}<a href="{{ other.url | default: "/" | relative_url }}" hreflang="en" lang="en">English</a>{% else %}<a href="{{ other.url | default: "/nl/" | relative_url }}" hreflang="nl" lang="nl">Nederlands</a>{% endif %}</nav>
   {% include menu.html menu=site.external %}
 </header>
 

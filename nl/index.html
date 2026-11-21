@@ -1,0 +1,27 @@
+---
+layout: default
+title: "Home"
+seo_title: "Tom Tourwé — O&O-projectvoorstellen en toegepaste AI"
+description: "Tom Tourwé over het schrijven van sterke O&O-projectvoorstellen en het uitvoeren van toegepaste AI-projecten."
+permalink: "/nl/"
+lang: "nl"
+translations:
+  - { lang: "en", url: "/" }
+---
+
+{% assign about_page = site.pages | where: "url", "/nl/over-mij/" | first %}
+{% if about_page %}
+  <article>
+    <header><h1>{{ about_page.title }}</h1></header>
+    {{ about_page.content }}
+  </article>
+{% endif %}
+
+{% assign posts = site.posts | where: "lang", "nl" %}
+{% for post in posts %}
+  <article>
+    {% include meta.html post=post %}
+    {{ post.excerpt }}
+    <footer class="button"><a href="{{ post.url | relative_url }}">lees meer</a></footer>
+  </article>
+{% endfor %}

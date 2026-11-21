@@ -2,6 +2,8 @@
 title: "Working with an external proposal writer: considerations for a strong R&D proposal"
 seo_title: "Working with a VLAIO proposal writer: what to expect"
 description: "What an external proposal writer can and cannot do for your VLAIO proposal, what you must provide yourself, and how to choose one."
+translations:
+  - { lang: "nl", url: "/nl/samenwerken-met-een-schrijver-van-projectvoorstellen/" }
 layout: post
 ---
 

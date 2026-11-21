@@ -1,5 +1,6 @@
 title: "Tom Tourwé — software / AI engineer, PhD"
 author: "Tom Tourwé"
+title_nl: "Tom Tourwé — software / AI engineer, PhD"
 description: "Tom Tourwé on writing strong R&D funding proposals and running applied AI projects."
 permalink: /:title/
 lang: "en"
@@ -23,6 +24,10 @@ show_minimal: false # remove all clutter
 navigation: # accepts {file, title, url, icon, sidebaricon}
   - { file: "archive.html", sidebaricon: home }
   - { file: "README.md", sidebaricon: address-card }
+
+navigation_nl: # the menu on Dutch pages (lang: "nl")
+  - { title: "Archief", url: "/nl/archief/" }
+  - { title: "Over mij", url: "/nl/over-mij/" }
 
 external: # accepts {file, title, url, icon, sidebaricon}
   - { title: Mail, icon: envelope, url: "special-contact" }

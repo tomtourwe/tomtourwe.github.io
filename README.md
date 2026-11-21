@@ -3,6 +3,8 @@ title: "About me"
 seo_title: "About Tom Tourwé"
 description: "Software and AI engineer with a PhD and 15+ years in AI projects, who writes and evaluates R&D funding proposals."
 permalink: "/about/"
+translations:
+  - { lang: "nl", url: "/nl/over-mij/" }
 layout: page
 ---
 

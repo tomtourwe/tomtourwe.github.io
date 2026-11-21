@@ -1,13 +1,16 @@
 ---
 title: "Problem statements that convince: from customer pain to AI solution"
+seo_title: "Problem statements that convince in an R&D proposal"
+description: "How to describe a concrete problem in an R&D proposal, show that it matters, and explain why AI is needed to solve it."
+translations:
+  - { lang: "nl", url: "/nl/probleemstelling-die-overtuigt/" }
 layout: post
 date: 2026-01-10
 ---
 
-This article highlights aspects of problem statements that I find crucial for a convincing R&D proposal. A strong proposal starts with a concrete customer problem, not a technology looking for an application. From a my perspective as a reviewer, the critical questions are: what problem are you solving, why does it matter, and why is AI specifically the right tool to address it?
+This article highlights aspects of problem statements that I find crucial for a convincing R&D proposal. A strong proposal starts with a concrete customer problem, not a technology looking for an application. From my perspective as a reviewer, the critical questions are: what problem are you solving, why does it matter, and why is AI specifically the right tool to address it?
 
-For a broader view of how evaluators judge AI and R&D proposals, see my [evaluation guide](/evaluation-guide).
-.
+For a broader view of how evaluators judge AI and R&D proposals, see my [evaluation guide](/evaluation-guide/).
 
 
 ---
@@ -46,7 +49,7 @@ The weak example is vague: it doesn’t quantify the impact, indicate how often 
 
 ### Connecting the problem to an AI solution
 
-Even when the problem is real and significant, AI might not be _required_ to address it. AI is currently hyped, and simply stating that AI will be used to solve it problem is not sufficient to justify an R&D investment. You need to clearly explain why AI is necessary for this specific problem, and why more traditional approaches can not achieve the same results.
+Even when the problem is real and significant, AI might not be _required_ to address it. AI is currently hyped, and simply stating that AI will be used to solve the problem is not sufficient to justify an R&D investment. You need to clearly explain why AI is necessary for this specific problem, and why more traditional approaches cannot achieve the same results.
 
 AI is required when the problem cannot be solved easily by humans. The patterns involved may be too complex, subtle, variable, or numerous to handle manually. AI can learn from large amounts of data, adapt as conditions change, and spot signals that simpler methods miss. For example, predicting unplanned equipment failures using sensor data could be possible with predictive modeling techniques, but would be nearly impossible with manual inspection alone. Similarly, finding the right information in a large customer service database can be solved with natural language understanding and retrieval, while conventional keyword search would miss context and nuance. These are examples of good AI mappings: clearly specifying the capability, the data used, and the output it produces. Importantly, the proposal should clearly and credibly show that you have access to the right data, in the right volumes, to make the AI solution possible.
 
