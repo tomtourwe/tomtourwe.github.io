@@ -23,10 +23,12 @@ show_minimal: false # remove all clutter
 
 navigation: # accepts {file, title, url, icon, sidebaricon}
   - { file: "archive.html", sidebaricon: home }
+  - { file: "services.md", title: "Proposal review", sidebaricon: clipboard-check }
   - { file: "README.md", sidebaricon: address-card }
 
 navigation_nl: # the menu on Dutch pages (lang: "nl")
   - { title: "Archief", url: "/nl/archief/" }
+  - { title: "Nalezen van voorstellen", url: "/nl/diensten/" }
   - { title: "Over mij", url: "/nl/over-mij/" }
 
 external: # accepts {file, title, url, icon, sidebaricon}
