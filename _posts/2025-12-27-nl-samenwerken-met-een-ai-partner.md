@@ -1,6 +1,6 @@
 ---
 title: "Samenwerken met een AI-partner: aandachtspunten voor een sterk O&O-projectvoorstel"
-seo_title: "Een AI-partner kiezen voor een O&O-project: checklist"
+seo_title: "Een AI-partner kiezen voor een O&O-projectvoorstel"
 description: "Hoe een sterke AI-partner eruitziet, en hoe je de samenwerking opzet, wanneer je O&O-steun aanvraagt voor een AI-project."
 permalink: "/nl/samenwerken-met-een-ai-partner/"
 lang: "nl"
@@ -22,7 +22,7 @@ Hoe deze punten passen in de bredere beoordeling van een voorstel, lees je in de
 
 ---
 
-### 1. Zorg voor een realistische verdeling van het werk
+## 1. Zorg voor een realistische verdeling van het werk
 Een sterk voorstel legt niet het grootste deel van het werk bij de AI-partner. Ook als AI essentieel is, gaat het project over meer dan modellen bouwen en algoritmes implementeren. Succes hangt af van een substantiële inbreng van jou, de partner die geen AI-specialist is: jij brengt de domeinkennis, de zakelijke context en het eigenaarschap over de resultaten.
 
 Dat begint bij het bepalen van duidelijke toepassingen en vereisten. Je moet uitleggen welke problemen opgelost moeten worden, hoe de oplossing gebruikt zal worden en welke prestaties in de praktijk aanvaardbaar zijn. Zonder die inbreng dreigt de AI-ontwikkeling te optimaliseren voor de verkeerde doelen.
@@ -35,7 +35,7 @@ Tot slot ben jij verantwoordelijk om de projectresultaten om te zetten in zakeli
 
 ---
 
-### 2. Zorg voor de juiste technische expertise aan beide kanten
+## 2. Zorg voor de juiste technische expertise aan beide kanten
 Een sterke AI-partner zet mensen in met een stevige technische achtergrond, zoals een opleiding in informatica of toegepaste AI. Tegelijk heb jij best concrete plannen om vergelijkbare expertise aan te werven of zelf op te bouwen. Dat toont dat je AI op lange termijn wilt inzetten, en het verkleint het risico dat je blijvend afhankelijk wordt van de externe partner.
 
 Dat niveau van expertise is belangrijk omdat AI-projecten van nature verkennend zijn. Vooraf is zelden duidelijk welke modellen, aanpakken of datavoorstellingen het best zullen werken. Een team moet experimenteren, alternatieven vergelijken en bijsturen naarmate er nieuwe inzichten komen. Dat goed doen vraagt mensen die de onderliggende methodes begrijpen, niet alleen weten hoe je de tools gebruikt.
@@ -48,7 +48,7 @@ Tot slot zijn AI-systemen softwaresystemen. Ze moeten gebouwd worden volgens deg
 
 ---
 
-### 3. Kies voor relevante domeinexpertise
+## 3. Kies voor relevante domeinexpertise
 Zoek bij het kiezen van een AI-partner naar expertise die past bij jouw specifieke probleemdomein, in plaats van brede, algemene AI-kennis. Veel AI-partners stellen dat ze bijna elk AI-probleem kunnen oplossen, met gelijkaardige marketingtaal en succesverhalen. In de praktijk is AI-expertise echter vaak sterk gespecialiseerd.
 
 Vandaag zijn er veel partners actief in duidelijk afgebakende niches, zoals [(3D-)beeldverwerking](https://www.datameister.ai/), [aanbevelingssystemen](https://www.froomle.ai/), [analyse van verkeer en mobiliteit](https://xyzt.ai/) of [planning](https://timefold.ai/). Die specialisaties bestaan omdat AI in elk van die domeinen goed toepassen specifieke ervaring en opgebouwde kennis vraagt.
@@ -59,7 +59,7 @@ Daarnaast hebben partners met een domeinfocus vaak bestaande platformen, tools o
 
 ---
 
-### 4. Kies technologie voor het probleem, niet omgekeerd
+## 4. Kies technologie voor het probleem, niet omgekeerd
 Een sterke AI-partner vermijdt technology push: technologie inzetten omdat ze populair is, niet omdat het probleem erom vraagt. Grote taalmodellen, deep learning en reinforcement learning zijn vandaag erg populair, maar niet elk probleem vraagt zulke geavanceerde technieken. In de praktijk volstaan eenvoudigere aanpakken vaak, en zijn ze ook geschikter.
 
 Klassieke machine-learningmethodes, zoals lineaire of logistische regressie, clustering, beslissingsbomen of gradient boosting, kunnen uitstekende resultaten opleveren met veel minder data, rekenkracht en ontwikkelwerk. Complexere modellen vragen typisch grote datasets, veel infrastructuur en lange trainingstijden. Weinig organisaties hebben, of hebben zelfs nood aan, data op de schaal van het internet of de middelen om dagen of weken modellen te trainen.
@@ -68,7 +68,7 @@ Pragmatische partners kiezen technologie op basis van het probleem en de beschik
 
 ---
 
-### 5. Maak kennisoverdracht tastbaar
+## 5. Maak kennisoverdracht tastbaar
 Veel voorstellen beweren dat ze "kennisoverdracht" en "co-creatie" tussen jou en de AI-partner ondersteunen, maar die termen hebben alleen waarde als ze gedragen worden door concrete manieren van samenwerken. Echte kennisoverdracht gebeurt niet via presentaties of af en toe een statusvergadering.
 
 Wat telt is nauwe, dagelijkse samenwerking. Een vaste expert van je AI-partner die regelmatig samen met jouw expert(s) werkt, beslissingen deelt, resultaten bekijkt en samen problemen oplost, is veel effectiever dan losjes omschreven contacten. Zo'n samenwerking laat kennis vanzelf overgaan als deel van het werk.
@@ -77,7 +77,7 @@ In het voorstel moet dat zichtbaar zijn in het werkprogramma. Taken moeten uitdr
 
 ---
 
-### 6. Plan de ingebruikname, het onderhoud en de continuïteit
+## 6. Plan de ingebruikname, het onderhoud en de continuïteit
 Het is belangrijk dat het voorstel beschrijft hoe het project verder gaat dan experimenten en prototypes: de ingebruikname, de integratie, de opvolging en het onderhoud op lange termijn. Een sterke AI-partner staat open voor een samenwerking waarin jij eigenaar blijft van de data en de modellen die tijdens het project ontstaan, en waarin je niet aan één leverancier vast komt te zitten. De partner is bereid om de oplossing indien nodig op jouw eigen infrastructuur te installeren, en om je team te helpen de oplossing te onderhouden en uit te breiden. Partners die niet akkoord gaan met deze principes, zijn misschien geen goede keuze voor een samenwerking op lange termijn.
 
 ---
@@ -93,3 +93,5 @@ Succesvolle AI-innovatieprojecten draaien niet alleen om de nieuwste modellen en
 - Zorg voor nauwe samenwerking: kennisoverdracht en co-creatie gebeuren via dagelijkse samenwerking, niet via rapportering op afstand.
 - Plan de ingebruikname en het gebruik op lange termijn: beschrijf in het voorstel hoe modellen in gebruik genomen, geïntegreerd, opgevolgd en onderhouden worden, voorbij experimenten en prototypes.
 - Leg het eigenaarschap vast en vermijd afhankelijkheid van één leverancier: data en modellen blijven eigendom van jouw organisatie, met duidelijke afspraken over onderhoud op lange termijn en de mogelijkheid om indien nodig van partner te veranderen.
+
+*Ik bouw een tool die een VLAIO-projectvoorstel nakijkt voor je het indient: hij toetst het voorstel aan wat de experten beoordelen, en duidt in de tekst zelf aan wat ontbreekt of onduidelijk is. Hij is nog in ontwikkeling, en wie hem op een eigen voorstel wil uitproberen, is welkom: <a href="#" class="contact-link" data-info-a="{{ site.contact_info.part_a }}" data-info-b="{{ site.contact_info.part_b }}">neem contact op</a>.*

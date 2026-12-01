@@ -1,6 +1,6 @@
 ---
 title: "Working with an AI partner: considerations for a strong R&D proposal"
-seo_title: "Choosing an AI partner for an R&D project: a checklist"
+seo_title: "Choosing an AI partner for an R&D funding proposal"
 description: "What a strong AI partner looks like, and how to set up the collaboration, when you apply for R&D funding for an AI project."
 translations:
   - { lang: "nl", url: "/nl/samenwerken-met-een-ai-partner/" }
@@ -16,11 +16,11 @@ Many organizations turn to external AI partners when they want to start an innov
 
 In this crowded landscape, success depends less on bold marketing claims or advanced technology and more on how well the partnership is structured and how well it fits the project. Selecting the right AI partner is therefore not just about technical capability, but about alignment in expectations, ways of working, and long-term goals.
 
-To understand how these considerations fit into the broader context of how a proposal is evaluated, read the [evaluation guide](/evaluation-guide)
+To understand how these considerations fit into the broader context of how a proposal is evaluated, read the [evaluation guide](/evaluation-guide/)
 
 ---
 
-### 1. Ensure a realistic division of effort
+## 1. Ensure a realistic division of effort
 A strong proposal does not assign most of the effort solely to the AI partner. Even when AI is essential, the project is about more than building models and implementing algorithms. Success depends on substantial input from you, the non-AI partner, who provides domain knowledge, business context, and ownership of the results.
 
 This starts with defining clear use cases and requirements. You must explain what problems need to be solved, how the solution will be used, and what acceptable performance looks like in practice. Without this input, AI development risks optimizing for the wrong objectives.
@@ -33,7 +33,7 @@ Finally and ultimately, you are responsible for turning project results into bus
 
 ---
 
-### 2. Ensure the right technical expertise on both sides. 
+## 2. Ensure the right technical expertise on both sides
 A strong AI partner involves people with solid technical backgrounds, such as formal education in computer science or applied AI. At the same time, you should have concrete plans to hire or develop similar expertise internally. This signals a long-term commitment to using AI and reduces the risk of becoming permanently dependent on the external partner.
 
 This level of expertise is important because AI projects are inherently exploratory. It is rarely clear upfront which models, approaches, or data representations will work best. A team needs to experiment, compare alternatives, and adapt as new insights emerge. Doing this effectively requires people who understand the underlying methods, not just how to use tools.
@@ -46,7 +46,7 @@ Finally, AI systems are software systems. They must be built according to sound 
 
 ---
 
-### 3. Focus on relevant domain expertise
+## 3. Focus on relevant domain expertise
 When selecting an AI partner, it is important to look for expertise that matches your specific problem domain, rather than broad, generic AI capabilities. Many AI partners position themselves as being able to solve almost any AI problem, using similar marketing language and success claims. In practice, however, AI expertise is often highly specialized.
 
 Today, there are many partners operating in clearly defined niches, such as [(3D) vision](https://www.datameister.ai/), [recommendation systems](https://www.froomle.ai/), [traffic and mobility analytics](https://xyzt.ai/) or [planning](https://timefold.ai/). These specializations exist because applying AI effectively in each of these areas requires dedicated experience and accumulated know-how.
@@ -57,7 +57,7 @@ In addition, domain-focused partners often have existing platforms, tools, or re
 
 ---
 
-### 4. Choose technology for the problem, not the other way around
+## 4. Choose technology for the problem, not the other way around
 A strong AI partner avoids technology push. While large language models, deep learning and reinforcement learning are currently very popular, not every problem requires such sophisticated techniques. In practice, simpler approaches are often sufficient and more appropriate.
 
 Classic machine learning methods — such as linear or logistic regression, clustering, decision trees, or gradient boosting — can deliver excellent results with far less data, compute, and development effort. More complex models typically require large datasets, significant infrastructure, and long training times. Few organizations have, or even need, the required internet-scale data or the resources to train models for days or weeks.
@@ -66,7 +66,7 @@ Pragmatic partners select technology based on the problem and the available cons
 
 ---
 
-### 5. Make knowledge transfer tangible
+## 5. Make knowledge transfer tangible
 Many proposals claim to support “knowledge transfer” and “co-creation” between you and the AI partner, but these terms only have value if they are backed by concrete ways of working. Effective knowledge transfer does not happen through presentations or occasional status meetings alone.
 
 What matters is close, day-to-day collaboration. Having a dedicated expert from your AI partner work alongside your expert(s) on a regular basis — sharing decisions, reviewing results, and solving problems together — is far more effective than loosely defined interactions. This kind of collaboration allows knowledge to be absorbed naturally as part of the work.
@@ -75,7 +75,7 @@ In proposals, this should be visible in the work program. Tasks should explicitl
 
 ---
 
-### 6. Plan for deployment, maintenance and continuity
+## 6. Plan for deployment, maintenance and continuity
 In the proposal, it’s important to describe how the project moves beyond experiments and prototypes, including deployment, integration, monitoring, and long-term maintenance. A strong AI partner is open to collaborating under a model where you retain ownership of the data and models generated during the project, and where vendor lock-in is avoided. They should be willing to support deployment on your premises if needed and help your team maintain and extend the solution over time. Partners unwilling to agree to these principles may not be a suitable fit for long-term collaboration.
 
 ---
@@ -91,3 +91,5 @@ Successful AI innovation projects aren't just about using the newest models and 
 - Foster close collaboration: ensure knowledge transfer and co-creation happen through day-to-day collaboration rather than distant reporting.
 - Plan for deployment and long-term use: describe in the proposal how models will be deployed, integrated, monitored, and maintained beyond experiments and prototypes.
 - Clarify ownership and avoid lock-in: data and model ownership should remain with your organization, with clear agreements to support long-term maintenance and the ability to switch partners if needed.
+
+*I am building a tool that reviews a VLAIO project proposal before you submit it: it checks the proposal against what the evaluators look for, and marks in the text itself what is missing or unclear. It is still in development, and I welcome anyone who wants to try it on their own proposal: <a href="#" class="contact-link" data-info-a="{{ site.contact_info.part_a }}" data-info-b="{{ site.contact_info.part_b }}">get in touch</a>.*
