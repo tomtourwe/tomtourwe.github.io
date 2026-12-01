@@ -20,7 +20,7 @@ Ik ben software / AI engineer, met een doctoraat in de informatica en meer dan 1
 
 ## Ervaring met O&O en subsidies
 
-Doorheen mijn loopbaan heb ik O&O-projecten geschreven, uitgevoerd en geleid, zowel op nationaal als op Europees niveau: in Vlaanderen voor [VLAIO](https://www.vlaio.be/), in Brussel voor [Innoviris](https://www.innoviris.brussels/nl), en in de Europese programma's [ITEA](https://itea4.org/), ARTEMIS en ECSEL. Ik ben ook expert-beoordelaar voor [VLAIO](https://www.vlaio.be/), waar ik O&O-projectvoorstellen beoordeel, vooral in de domeinen AI, software en industriële technologie.
+Doorheen mijn loopbaan heb ik O&O-projecten geschreven, uitgevoerd en geleid, zowel op nationaal als op Europees niveau: in Vlaanderen voor [VLAIO](https://www.vlaio.be/), in Brussel voor [Innoviris](https://www.innoviris.brussels/nl), en in de Europese programma's [ITEA](https://itea4.org/), Eurostars, ARTEMIS en ECSEL. Ik ben ook expert-beoordelaar voor [VLAIO](https://www.vlaio.be/), waar ik O&O-projectvoorstellen beoordeel, vooral in de domeinen AI, software en industriële technologie.
 
 Die combinatie van technisch werk, projecten uitvoeren en voorstellen beoordelen heeft me inzicht gegeven in wat O&O-projectvoorstellen doet slagen of falen, niet alleen in theorie maar ook in de praktijk.
 
