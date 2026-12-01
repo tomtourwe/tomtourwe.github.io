@@ -19,7 +19,7 @@ I'm a software and AI engineer with a PhD in Computer Science and 15+ years of e
 
 ## R&D and Funding Experience
 
-Throughout my career, I've been involved in writing, executing, and managing R&D projects at both national and European level. I also serve as an expert reviewer for [VLAIO](https://www.vlaio.be/), where I evaluate R&D proposals — primarily in AI, software, and industrial technology domains.
+Throughout my career, I've been involved in writing, executing, and managing R&D projects at both national and European level: in Flanders for [VLAIO](https://www.vlaio.be/), in Brussels for [Innoviris](https://www.innoviris.brussels/), and in the European programmes [ITEA](https://itea4.org/), ARTEMIS and ECSEL. I also serve as an expert reviewer for [VLAIO](https://www.vlaio.be/), where I evaluate R&D proposals — primarily in AI, software, and industrial technology domains.
 
 This combination of technical work, project execution, and proposal evaluation has given me insight into what makes R&D proposals succeed or fail — not just in theory, but in practice.
 
