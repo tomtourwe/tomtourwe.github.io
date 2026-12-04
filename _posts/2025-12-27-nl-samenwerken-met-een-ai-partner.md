@@ -1,7 +1,7 @@
 ---
 title: "Samenwerken met een AI-partner: aandachtspunten voor een sterk O&O-projectvoorstel"
 seo_title: "Een AI-partner kiezen voor een O&O-projectvoorstel"
-description: "Hoe een sterke AI-partner eruitziet, en hoe je de samenwerking opzet, wanneer je O&O-steun aanvraagt voor een AI-project."
+description: "Hoe een sterke AI-partner eruitziet: een checklist om AI-partners te vergelijken, en om de samenwerking op te zetten wanneer je O&O-steun aanvraagt voor een AI-project."
 permalink: "/nl/samenwerken-met-een-ai-partner/"
 lang: "nl"
 translations:
@@ -9,7 +9,7 @@ translations:
 layout: post
 ---
 
-Op basis van lessen uit verschillende AI-innovatieprojecten beschrijft dit artikel de praktische kenmerken van een sterke AI-partner en van een goed opgezette samenwerking. Je kunt ze gebruiken als checklist bij het opstellen van een O&O-projectvoorstel, om de kans te vergroten dat je voorstel goedgekeurd wordt.
+Op basis van lessen uit verschillende AI-innovatieprojecten beschrijft dit artikel de praktische kenmerken van een sterke AI-partner en van een goed opgezette samenwerking. Zoek je een AI-partner voor een innovatieproject, dan kun je ze gebruiken als checklist om kandidaten te vergelijken. Stel je een O&O-projectvoorstel op, dan vergroten ze ook de kans dat je voorstel goedgekeurd wordt.
 
 
 

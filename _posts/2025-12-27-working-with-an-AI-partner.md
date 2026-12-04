@@ -1,13 +1,13 @@
 ---
 title: "Working with an AI partner: considerations for a strong R&D proposal"
 seo_title: "Choosing an AI partner for an R&D funding proposal"
-description: "What a strong AI partner looks like, and how to set up the collaboration, when you apply for R&D funding for an AI project."
+description: "What a strong AI partner looks like: a checklist to compare AI partners, and to set up the collaboration when you apply for R&D funding for an AI project."
 translations:
   - { lang: "nl", url: "/nl/samenwerken-met-een-ai-partner/" }
 layout: post
 ---
 
-Based on lessons learned across multiple AI innovation projects, this article describes practical characteristics of a strong AI partner and a well-structured collaboration. They can be used as a checklist when developing an R&D funding proposal and help increase the likelihood of your proposal being accepted.
+Based on lessons learned across multiple AI innovation projects, this article describes practical characteristics of a strong AI partner and a well-structured collaboration. If you are looking for an AI partner for any innovation project, you can use them as a checklist to compare candidates. When you develop an R&D funding proposal, they also help increase the likelihood of your proposal being accepted.
 
 
 
